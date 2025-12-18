@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- نفس head مثل projects.html -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فيلا فاخرة في الرياض - LUMÉ Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-details.css">
+    <!-- PWA Meta Tags -->
+<meta name="theme-color" content="#8B7355">
+<link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<!-- Service Worker Registration -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/service-worker.js')
+        .then(registration => {
+          console.log('ServiceWorker registration successful');
+        })
+        .catch(err => {
+          console.log('ServiceWorker registration failed: ', err);
+        });
+    });
+  }
+</script>
+</head>
+<body>
+    <!-- نفس Navbar -->
+    <header class="navbar">
+        <!-- ... -->
+    </header>
+
+    <!-- Project Hero -->
+    <section class="project-details-hero">
+        <div class="container">
+            <div class="project-hero-content" data-aos="fade-up">
+                <h1 class="project-title">فيلا فاخرة في الرياض</h1>
+                <p class="project-subtitle">تصميم داخلي كامل يدمج الفخامة والعصرية</p>
+                <div class="project-meta">
+                    <span class="meta-item">
+                        <i class="fas fa-calendar"></i>
+                        تم التسليم: يناير 2024
+                    </span>
+                    <span class="meta-item">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                        المساحة: 800 م²
+                    </span>
+                    <span class="meta-item">
+                        <i class="fas fa-clock"></i>
+                        المدة: 4 أشهر
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery -->
+    <section class="project-gallery-section">
+        <div class="container">
+            <div class="gallery-main" data-aos="fade-up">
+                <div class="main-image">
+                    <img src="https://images.unsplash.com/photo-1615529328331-f8917597711f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="تصميم الفيلا الرئيسي" class="gallery-img active">
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="غرفة المعيشة" class="gallery-img">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="المطبخ" class="gallery-img">
+                </div>
+                
+                <div class="gallery-controls">
+                    <button class="gallery-prev">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <button class="gallery-next">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="gallery-thumbnails" data-aos="fade-up" data-aos-delay="200">
+                <div class="thumbnail active" data-index="0">
+                    <img src="https://images.unsplash.com/photo-1615529328331-f8917597711f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="">
+                </div>
+                <div class="thumbnail" data-index="1">
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="">
+                </div>
+                <div class="thumbnail" data-index="2">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details -->
+    <section class="project-info-section">
+        <div class="container">
+            <div class="project-info-grid">
+                <div class="project-description" data-aos="fade-right">
+                    <h2 class="section-title">عن المشروع</h2>
+                    <p class="description-text">
+                        هذا المشروع يمثل تحفة فنية في عالم التصميم الداخلي، حيث قمنا بتحويل فيلا تقليدية 
+                        إلى تحفة عصرية تجمع بين راحة العائلة والفخامة المعاصرة.
+                    </p>
+                    <p class="description-text">
+                        ركزنا على تدفق الضوء الطبيعي وتوزيع المساحات بشكل يلبي احتياجات العائلة مع الحفاظ 
+                        على الخصوصية والهدوء في كل ركن من أركان الفيلا.
+                    </p>
+                    
+                    <div class="features-list">
+                        <h3>المميزات الرئيسية:</h3>
+                        <ul>
+                            <li>تصميم مخصص للأثاث يدوياً</li>
+                            <li>نظام إضاءة ذكي يمكن التحكم به عن بعد</li>
+                            <li>مواد طبيعية عالية الجودة</li>
+                            <li>حلول تخزين مبتكرة</li>
+                            <li>تكييف مركزي مخفي</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="project-services" data-aos="fade-left">
+                    <h2 class="section-title">الخدمات المقدمة</h2>
+                    <div class="services-list">
+                        <div class="service-item">
+                            <i class="fas fa-pencil-ruler"></i>
+                            <h3>تصميم داخلي كامل</h3>
+                            <p>تصميم شامل لكل المساحات مع تنسيق الألوان والمواد</p>
+                        </div>
+                        <div class="service-item">
+                            <i class="fas fa-cube"></i>
+                            <h3>تصوير ثلاثي الأبعاد</h3>
+                            <p>عرض التصميم النهائي بتقنية 3D قبل التنفيذ</p>
+                        </div>
+                        <div class="service-item">
+                            <i class="fas fa-tools"></i>
+                            <h3>إشراف على التنفيذ</h3>
+                            <p>متابعة عملية التنفيذ مع المقاولين والموردين</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Section -->
+    <section class="before-after-section" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title text-center">قبل وبعد</h2>
+            <div class="comparison-container">
+                <div class="before">
+                    <h3>قبل التصميم</h3>
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="قبل">
+                </div>
+                <div class="after">
+                    <h3>بعد التصميم</h3>
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="بعد">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="project-cta-section" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-content">
+                <h2>هل ترغب في تصميم مشابه؟</h2>
+                <p>تواصل معنا لتحويل مساحتك إلى تحفة فنية</p>
+                <a href="quote.html" class="btn-primary">طلب عرض سعر</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- ... -->
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/project-details.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

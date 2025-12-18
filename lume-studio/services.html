@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمات - LUMÉ Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/services.css">
+    <!-- PWA Meta Tags -->
+<meta name="theme-color" content="#8B7355">
+<link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<!-- Service Worker Registration -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/service-worker.js')
+        .then(registration => {
+          console.log('ServiceWorker registration successful');
+        })
+        .catch(err => {
+          console.log('ServiceWorker registration failed: ', err);
+        });
+    });
+  }
+</script>
+</head>
+<body>
+    <!-- نفس Navbar -->
+    <header class="navbar">
+        <!-- ... -->
+    </header>
+
+    <!-- Services Hero -->
+    <section class="page-hero services-hero">
+        <div class="container">
+            <div class="page-hero-content" data-aos="fade-up">
+                <h1 class="page-hero-title">خدماتنا <span class="highlight">المتميزة</span></h1>
+                <p class="page-hero-subtitle">
+                    نقدم حلولاً شاملة تحول أحلامك إلى واقع فاخر
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Process -->
+    <section class="process-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">عملية <span class="highlight">العمل</span></h2>
+            
+            <div class="process-steps">
+                <div class="process-step" data-aos="fade-right" data-aos-delay="100">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>الاستشارة</h3>
+                        <p>نلتقي بك لفهم احتياجاتك وأسلوب حياتك</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                </div>
+                
+                <div class="process-step" data-aos="fade-right" data-aos-delay="200">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>التصميم المبدئي</h3>
+                        <p>نقدم تصورات أولية وخطط توزيع المساحات</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                </div>
+                
+                <div class="process-step" data-aos="fade-right" data-aos-delay="300">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>التصوير ثلاثي الأبعاد</h3>
+                        <p>نعرض التصميم النهائي بتقنية 3D واقعية</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                </div>
+                
+                <div class="process-step" data-aos="fade-right" data-aos-delay="400">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>التنفيذ</h3>
+                        <p>نشرف على تنفيذ التصميم بأعلى معايير الجودة</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-grid-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">خدماتنا <span class="highlight">التفصيلية</span></h2>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <h3 class="service-title">تصميم داخلي متكامل</h3>
+                            <p class="service-description">
+                                تصميم شامل لكل عناصر المساحة الداخلية مع تنسيق متكامل
+                            </p>
+                            <span class="service-read-more">اعرف المزيد</span>
+                        </div>
+                        <div class="service-card-back">
+                            <h4>يشمل:</h4>
+                            <ul>
+                                <li>توزيع المساحات</li>
+                                <li>اختيار الألوان</li>
+                                <li>تنسيق الإضاءة</li>
+                                <li>اختيار المواد</li>
+                                <li>تصميم أثاث مخصص</li>
+                            </ul>
+                            <a href="quote.html" class="btn-small">طلب الخدمة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon">
+                                <i class="fas fa-vector-square"></i>
+                            </div>
+                            <h3 class="service-title">تخطيط المساحات</h3>
+                            <p class="service-description">
+                                تحليل وتخطيط المساحات لتحقيق أقصى استفادة من كل متر
+                            </p>
+                            <span class="service-read-more">اعرف المزيد</span>
+                        </div>
+                        <div class="service-card-back">
+                            <h4>يشمل:</h4>
+                            <ul>
+                                <li>تحليل احتياجات المساحة</li>
+                                <li>تخطيط توزيع الأثاث</li>
+                                <li>دراسة حركة المرور</li>
+                                <li>تحسين الوظائف</li>
+                                <li>زيادة الكفاءة</li>
+                            </ul>
+                            <a href="quote.html" class="btn-small">طلب الخدمة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <h3 class="service-title">تصوير ثلاثي الأبعاد</h3>
+                            <p class="service-description">
+                                تصوير واقعي للمساحة النهائية قبل البدء في التنفيذ
+                            </p>
+                            <span class="service-read-more">اعرف المزيد</span>
+                        </div>
+                        <div class="service-card-back">
+                            <h4>يشمل:</h4>
+                            <ul>
+                                <li>نماذج 3D واقعية</li>
+                                <li>جولات افتراضية</li>
+                                <li>تعديلات فورية</li>
+                                <li>عرض الإضاءة</li>
+                                <li>مقاطع فيديو</li>
+                            </ul>
+                            <a href="quote.html" class="btn-small">طلب الخدمة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon">
+                                <i class="fas fa-clipboard-check"></i>
+                            </div>
+                            <h3 class="service-title">إشراف على التنفيذ</h3>
+                            <p class="service-description">
+                                متابعة عملية التنفيذ مع الحرفيين والمقاولين
+                            </p>
+                            <span class="service-read-more">اعرف المزيد</span>
+                        </div>
+                        <div class="service-card-back">
+                            <h4>يشمل:</h4>
+                            <ul>
+                                <li>متابعة الجودة</li>
+                                <li>التأكد من المطابقة</li>
+                                <li>تنسيق مع الحرفيين</li>
+                                <li>مراقبة الميزانية</li>
+                                <li>ضمان التسليم</li>
+                            </ul>
+                            <a href="quote.html" class="btn-small">طلب الخدمة</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">أسئلة <span class="highlight">شائعة</span></h2>
+            
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>كم تستغرق عملية التصميم؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>تختلف المدة حسب حجم المشروع، ولكن في المتوسط:</p>
+                        <ul>
+                            <li>شقة: 2-3 أسابيع للتصميم</li>
+                            <li>فيلا: 4-6 أسابيع للتصميم</li>
+                            <li>مشروع تجاري: 6-8 أسابيع للتصميم</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>هل تقدمون خدمات للمدن الأخرى؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، نقدم خدماتنا في جميع مدن المملكة، مع إمكانية العمل عن بعد للمشاريع في الخارج.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>ما هي طريقة الدفع المتاحة؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نوفر عدة خيارات للدفع:</p>
+                        <ul>
+                            <li>تحويل بنكي</li>
+                            <li>بطاقات الائتمان</li>
+                            <li>الدفع على أقساط</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h3>هل يمكنني رؤية التصميم قبل الالتزام؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، نقدم نماذج أولية ورسومات 3D يمكنك مشاهدتها وتعديلها قبل البدء في التنفيذ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="services-cta-section" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-content">
+                <h2>مستعد لبدء مشروعك؟</h2>
+                <p>تواصل معنا الآن للحصول على استشارة مجانية</p>
+                <a href="contact.html" class="btn-primary">تواصل معنا</a>
+                <a href="quote.html" class="btn-secondary">طلب عرض سعر</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- ... -->
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/services.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

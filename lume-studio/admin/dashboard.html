@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - الرئيسية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="admin.css">
+    <!-- PWA Meta Tags -->
+<meta name="theme-color" content="#8B7355">
+<link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<!-- Service Worker Registration -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/service-worker.js')
+        .then(registration => {
+          console.log('ServiceWorker registration successful');
+        })
+        .catch(err => {
+          console.log('ServiceWorker registration failed: ', err);
+        });
+    });
+  }
+</script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <i class="fas fa-palette" style="color: var(--accent-color); font-size: 24px;"></i>
+                    <span>LUMÉ Dashboard</span>
+                </div>
+                
+                <div class="user-info">
+                    <div class="user-avatar">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Admin">
+                    </div>
+                    <div class="user-details">
+                        <h4>أحمد الفهد</h4>
+                        <p>مدير النظام</p>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-menu">
+                <a href="dashboard.html" class="menu-item active">
+                    <i class="fas fa-home"></i>
+                    <span>الرئيسية</span>
+                </a>
+                
+                <a href="projects.html" class="menu-item">
+                    <i class="fas fa-project-diagram"></i>
+                    <span>المشاريع</span>
+                    <span class="menu-badge">12</span>
+                </a>
+                
+                <a href="add-project.html" class="menu-item">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>إضافة مشروع</span>
+                </a>
+                
+                <a href="gallery.html" class="menu-item">
+                    <i class="fas fa-images"></i>
+                    <span>المعرض</span>
+                </a>
+                
+                <div class="menu-divider"></div>
+                
+                <a href="messages.html" class="menu-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>الرسائل</span>
+                    <span class="menu-badge">3</span>
+                </a>
+                
+                <a href="settings.html" class="menu-item">
+                    <i class="fas fa-cog"></i>
+                    <span>الإعدادات</span>
+                </a>
+                
+                <a href="../index.html" class="menu-item">
+                    <i class="fas fa-external-link-alt"></i>
+                    <span>الموقع العام</span>
+                </a>
+                
+                <a href="login.html" class="menu-item">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>تسجيل الخروج</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-title">
+                    <h1>مرحباً بعودتك، أحمد 👋</h1>
+                    <p>إحصائيات وأداء موقع LUMÉ Studio</p>
+                </div>
+                
+                <div class="header-actions">
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <div class="search-box">
+                        <input type="text" placeholder="ابحث عن...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    
+                    <button class="notification-bell">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                    
+                    <button class="logout-btn" id="logoutBtn">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>تسجيل الخروج</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="fade-up">
+                    <div class="stat-header">
+                        <div class="stat-title">
+                            <h3>إجمالي المشاريع</h3>
+                            <p>جميع المشاريع المنشورة</p>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                    </div>
+                    <div class="stat-number">42</div>
+                    <div class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>12% زيادة هذا الشهر</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-header">
+                        <div class="stat-title">
+                            <h3>طلبات جديدة</h3>
+                            <p>طلبات هذا الشهر</p>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                    </div>
+                    <div class="stat-number">18</div>
+                    <div class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>5% زيادة عن الشهر الماضي</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-header">
+                        <div class="stat-title">
+                            <h3>معدل التفاعل</h3>
+                            <p>نسبة الزوار إلى العملاء</p>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="stat-number">68%</div>
+                    <div class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>8% زيادة هذا الشهر</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-header">
+                        <div class="stat-title">
+                            <h3>متوسط الرد</h3>
+                            <p>متوسط وقت الرد على الرسائل</p>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                    </div>
+                    <div class="stat-number">4.2 س</div>
+                    <div class="stat-change negative">
+                        <i class="fas fa-arrow-down"></i>
+                        <span>1.1 س انخفاض هذا الشهر</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Projects -->
+            <div class="section-card" data-aos="fade-up">
+                <div class="section-header">
+                    <h2>أحدث المشاريع</h2>
+                    <a href="add-project.html" class="add-project-btn">
+                        <i class="fas fa-plus"></i>
+                        إضافة مشروع جديد
+                    </a>
+                </div>
+                
+                <div class="table-responsive">
+                    <table class="projects-table">
+                        <thead>
+                            <tr>
+                                <th>المشروع</th>
+                                <th>النوع</th>
+                                <th>التاريخ</th>
+                                <th>الحالة</th>
+                                <th>الإجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="table-project">
+                                        <div class="project-image">
+                                            <img src="https://images.unsplash.com/photo-1615529328331-f8917597711f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Project">
+                                        </div>
+                                        <div class="project-info">
+                                            <h4>فيلا فاخرة في الرياض</h4>
+                                            <p>تصميم داخلي كامل</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>سكني</td>
+                                <td>15 يناير 2024</td>
+                                <td>
+                                    <span class="status-badge published">منشور</span>
+                                </td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="action-btn edit-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="action-btn delete-btn">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            
+                            <tr>
+                                <td>
+                                    <div class="table-project">
+                                        <div class="project-image">
+                                            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Project">
+                                        </div>
+                                        <div class="project-info">
+                                            <h4>مكتب محاماة عصري</h4>
+                                            <p>تصميم مكتبي احترافي</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>تجاري</td>
+                                <td>10 يناير 2024</td>
+                                <td>
+                                    <span class="status-badge published">منشور</span>
+                                </td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="action-btn edit-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="action-btn delete-btn">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            
+                            <tr>
+                                <td>
+                                    <div class="table-project">
+                                        <div class="project-image">
+                                            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Project">
+                                        </div>
+                                        <div class="project-info">
+                                            <h4>كافيه راقي في جدة</h4>
+                                            <p>تصميم داخلي لكافيه</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>كافيهات</td>
+                                <td>5 يناير 2024</td>
+                                <td>
+                                    <span class="status-badge draft">مسودة</span>
+                                </td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="action-btn edit-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="action-btn delete-btn">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Recent Messages -->
+            <div class="section-card" data-aos="fade-up">
+                <div class="section-header">
+                    <h2>آخر الرسائل</h2>
+                    <a href="messages.html" class="btn-secondary">عرض الكل</a>
+                </div>
+                
+                <div class="messages-list">
+                    <!-- Messages will be loaded here -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="admin.js"></script>
+</body>
+</html>

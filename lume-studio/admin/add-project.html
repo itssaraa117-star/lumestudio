@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة مشروع جديد - LUMÉ Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href<!-- PWA Meta Tags -->
+<meta name="theme-color" content="#8B7355">
+<link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<!-- Service Worker Registration -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/service-worker.js')
+        .then(registration => {
+          console.log('ServiceWorker registration successful');
+        })
+        .catch(err => {
+          console.log('ServiceWorker registration failed: ', err);
+        });
+    });
+  }
+</script>="admin.css">
+    
+</head>
+<body>
+    <div class="dashboard">
+        <!-- نفس Sidebar -->
+        <aside class="sidebar">
+            <!-- ... نفس محتوى الـ Sidebar من dashboard.html ... -->
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-title">
+                    <h1>إضافة مشروع جديد</h1>
+                    <p>املأ التفاصيل لإضافة مشروع جديد إلى الموقع</p>
+                </div>
+                
+                <div class="header-actions">
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <a href="projects.html" class="btn-secondary">
+                        <i class="fas fa-arrow-right"></i>
+                        العودة للمشاريع
+                    </a>
+                </div>
+            </header>
+
+            <!-- Add Project Form -->
+            <div class="section-card" data-aos="fade-up">
+                <form id="addProjectForm" class="project-form">
+                    <div class="form-grid">
+                        <div class="form-section">
+                            <h3><i class="fas fa-info-circle"></i> معلومات المشروع الأساسية</h3>
+                            
+                            <div class="form-group">
+                                <label for="projectTitle">
+                                    <i class="fas fa-heading"></i>
+                                    عنوان المشروع
+                                </label>
+                                <input type="text" id="projectTitle" name="title" required 
+                                       placeholder="أدخل عنوان المشروع">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="projectCategory">
+                                    <i class="fas fa-tag"></i>
+                                    التصنيف
+                                </label>
+                                <select id="projectCategory" name="category" required>
+                                    <option value="" disabled selected>اختر التصنيف</option>
+                                    <option value="residential">سكني</option>
+                                    <option value="commercial">تجاري</option>
+                                    <option value="offices">مكاتب</option>
+                                    <option value="cafes">كافيهات</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="projectDescription">
+                                    <i class="fas fa-align-left"></i>
+                                    وصف المشروع
+                                </label>
+                                <textarea id="projectDescription" name="description" rows="5" required
+                                          placeholder="اكتب وصفاً مفصلاً للمشروع"></textarea>
+                                <div class="char-counter">
+                                    <span id="descCharCount">0</span> / 2000 حرف
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3><i class="fas fa-image"></i> صور المشروع</h3>
+                            
+                            <div class="form-group">
+                                <label for="projectImages">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    رفع الصور
+                                </label>
+                                <div class="file-upload-area">
+                                    <input type="file" id="projectImages" name="images" 
+                                           accept="image/*" multiple required>
+                                    <div class="upload-placeholder">
+                                        <i class="fas fa-images"></i>
+                                        <p>اسحب وأفلت الصور هنا أو انقر للاختيار</p>
+                                        <span class="file-types">(JPG, PNG, WebP - الحد الأقصى: 10 صور)</span>
+                                    </div>
+                                    <div class="image-preview" id="imagePreview"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="featuredImage">
+                                    <i class="fas fa-star"></i>
+                                    الصورة الرئيسية
+                                </label>
+                                <select id="featuredImage" name="featuredImage" required disabled>
+                                    <option value="" disabled selected>اختر صورة رئيسية بعد رفع الصور</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3><i class="fas fa-cogs"></i> تفاصيل إضافية</h3>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="projectLocation">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        الموقع
+                                    </label>
+                                    <input type="text" id="projectLocation" name="location" 
+                                           placeholder="مثال: الرياض، حي العليا">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="projectArea">
+                                        <i class="fas fa-expand-arrows-alt"></i>
+                                        المساحة (م²)
+                                    </label>
+                                    <input type="number" id="projectArea" name="area" 
+                                           placeholder="مثال: 250">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="projectDuration">
+                                        <i class="fas fa-clock"></i>
+                                        المدة
+                                    </label>
+                                    <input type="text" id="projectDuration" name="duration" 
+                                           placeholder="مثال: 3 أشهر">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="projectStatus">
+                                        <i class="fas fa-toggle-on"></i>
+                                        الحالة
+                                    </label>
+                                    <select id="projectStatus" name="status">
+                                        <option value="published">منشور</option>
+                                        <option value="draft">مسودة</option>
+                                        <option value="pending">في الانتظار</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="projectTags">
+                                    <i class="fas fa-tags"></i>
+                                    الوسوم
+                                </label>
+                                <input type="text" id="projectTags" name="tags" 
+                                       placeholder="أضف وسوم مفصولة بفواصل">
+                                <small class="help-text">مثال: فاخر, عصري, خشب طبيعي, إضاءة ذكية</small>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3><i class="fas fa-eye"></i> معاينة</h3>
+                            <div class="preview-card">
+                                <div class="preview-image">
+                                    <i class="fas fa-image"></i>
+                                    <p>ستظهر معاينة الصورة هنا</p>
+                                </div>
+                                <div class="preview-info">
+                                    <h4 id="previewTitle">عنوان المشروع</h4>
+                                    <p id="previewDescription">وصف المشروع سيظهر هنا...</p>
+                                    <div class="preview-tags" id="previewTags"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" class="btn-secondary" id="saveDraftBtn">
+                            <i class="fas fa-save"></i>
+                            حفظ كمسودة
+                        </button>
+                        
+                        <button type="submit" class="btn-primary" id="publishBtn">
+                            <span class="btn-text">
+                                <i class="fas fa-paper-plane"></i>
+                                نشر المشروع
+                            </span>
+                            <div class="loader">
+                                <div class="spinner"></div>
+                            </div>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <p class="modal-message" id="modalMessage"></p>
+            <div class="modal-actions">
+                <button class="modal-btn" id="closeModal">حسناً</button>
+                <a href="projects.html" class="modal-btn view-projects-btn">
+                    <i class="fas fa-eye"></i> عرض المشاريع
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+    <script src="add-project.js"></script>
+</body>
+</html>

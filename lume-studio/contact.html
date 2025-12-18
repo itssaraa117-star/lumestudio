@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا - LUMÉ Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <!-- PWA Meta Tags -->
+<meta name="theme-color" content="#8B7355">
+<link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<!-- Service Worker Registration -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/service-worker.js')
+        .then(registration => {
+          console.log('ServiceWorker registration successful');
+        })
+        .catch(err => {
+          console.log('ServiceWorker registration failed: ', err);
+        });
+    });
+  }
+</script>
+</head>
+<body>
+    <!-- نفس Navbar -->
+    <header class="navbar">
+        <!-- ... -->
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="page-hero contact-hero">
+        <div class="container">
+            <div class="page-hero-content" data-aos="fade-up">
+                <h1 class="page-hero-title">تواصل <span class="highlight">معنا</span></h1>
+                <p class="page-hero-subtitle">
+                    نحن هنا للإجابة على جميع استفساراتك ومساعدتك في بدء مشروعك
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="contact-info-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="info-title">موقعنا</h3>
+                    <p class="info-text">الرياض، حي العليا<br>شارع الملك فهد</p>
+                    <a href="https://maps.google.com/?q=الرياض+حي+العليا" target="_blank" class="info-link">
+                        عرض على الخريطة
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                
+                <div class="contact-info-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="info-title">اتصل بنا</h3>
+                    <p class="info-text">+966 50 123 4567<br>+966 11 234 5678</p>
+                    <a href="tel:+966501234567" class="info-link">
+                        اتصل الآن
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                
+                <div class="contact-info-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="info-title">البريد الإلكتروني</h3>
+                    <p class="info-text">info@lumestudio.com<br>support@lumestudio.com</p>
+                    <a href="mailto:info@lumestudio.com" class="info-link">
+                        أرسل بريداً
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                
+                <div class="contact-info-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="info-title">ساعات العمل</h3>
+                    <p class="info-text">الأحد - الخميس: 9 ص - 6 م<br>الجمعة - السبت: مغلق</p>
+                    <button class="info-link" id="appointmentBtn">
+                        حجز موعد
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-content-section">
+        <div class="container">
+            <div class="contact-content-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container" data-aos="fade-right">
+                    <h2 class="section-title">أرسل <span class="highlight">رسالة</span></h2>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="contactName" name="name" required 
+                                       placeholder="الاسم الكامل">
+                                <div class="focus-line"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="contactEmail" name="email" required 
+                                       placeholder="البريد الإلكتروني">
+                                <div class="focus-line"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="contactSubject" name="subject" required 
+                                   placeholder="موضوع الرسالة">
+                            <div class="focus-line"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="contactMessage" name="message" rows="6" required 
+                                      placeholder="اكتب رسالتك هنا..."></textarea>
+                            <div class="focus-line"></div>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-text">إرسال الرسالة</span>
+                            <div class="loader">
+                                <div class="spinner"></div>
+                            </div>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- WhatsApp & Map -->
+                <div class="contact-sidebar" data-aos="fade-left" data-aos-delay="200">
+                    <!-- WhatsApp CTA -->
+                    <div class="whatsapp-card">
+                        <div class="whatsapp-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="whatsapp-content">
+                            <h3>تواصل مباشر عبر واتساب</h3>
+                            <p>للرد السريع على استفساراتك</p>
+                            <a href="whatsapp://send?phone=+966501234567" class="whatsapp-btn" id="whatsappBtn">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>ابدأ المحادثة</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Map -->
+                    <div class="map-container">
+                        <h3 class="map-title">موقعنا على الخريطة</h3>
+                        <div class="map-placeholder">
+                            <div class="map-image">
+                                <!-- You can replace this with actual Google Maps embed -->
+                                <div class="map-overlay">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                    <p>انقر لعرض الخريطة التفاعلية</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Media -->
+                    <div class="social-contact">
+                        <h3>تابعنا على وسائل التواصل</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-pinterest"></i>
+                                <span>Pinterest</span>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-behance"></i>
+                                <span>Behance</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Quick Links -->
+    <section class="faq-links-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">أسئلة <span class="highlight">شائعة</span></h2>
+            
+            <div class="faq-links-grid">
+                <a href="#working-hours" class="faq-link" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-clock"></i>
+                    <span>ما هي ساعات العمل؟</span>
+                </a>
+                
+                <a href="#response-time" class="faq-link" data-aos="fade-up" data-aos-delay="150">
+                    <i class="fas fa-hourglass-half"></i>
+                    <span>متى سأحصل على رد؟</span>
+                </a>
+                
+                <a href="#appointment" class="faq-link" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>كيف أحجز موعد؟</span>
+                </a>
+                
+                <a href="#consultation" class="faq-link" data-aos="fade-up" data-aos-delay="250">
+                    <i class="fas fa-comments"></i>
+                    <span>هل الاستشارة مجانية؟</span>
+                </a>
+                
+                <a href="#location" class="faq-link" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-map-signs"></i>
+                    <span>كيف أصل إلى مكتبكم؟</span>
+                </a>
+                
+                <a href="#payment" class="faq-link" data-aos="fade-up" data-aos-delay="350">
+                    <i class="fas fa-credit-card"></i>
+                    <span>ما هي طرق الدفع المتاحة؟</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- ... -->
+    </footer>
+
+    <!-- Appointment Modal -->
+    <div class="appointment-modal" id="appointmentModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2 class="modal-title">حجز <span class="highlight">موعد</span></h2>
+            <form id="appointmentForm" class="appointment-form">
+                <div class="form-group">
+                    <input type="text" placeholder="الاسم" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="رقم الهاتف" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="" disabled selected>اختر التوقيت</option>
+                        <option value="9am">9:00 ص</option>
+                        <option value="10am">10:00 ص</option>
+                        <option value="11am">11:00 ص</option>
+                        <option value="12pm">12:00 م</option>
+                        <option value="1pm">1:00 م</option>
+                        <option value="2pm">2:00 م</option>
+                        <option value="3pm">3:00 م</option>
+                        <option value="4pm">4:00 م</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">تأكيد الحجز</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMÉ Studio - تصميم داخلي فاخر</title>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- الخطوط -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- مكتبات التأثيرات -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- CSS الخاص بنا -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- PWA Meta Tags -->
+<meta name="theme-color" content="#8B7355">
+<link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<!-- Service Worker Registration -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/service-worker.js')
+        .then(registration => {
+          console.log('ServiceWorker registration successful');
+        })
+        .catch(err => {
+          console.log('ServiceWorker registration failed: ', err);
+        });
+    });
+  }
+</script>
+</head>
+<body>
+    <!-- Preloader -->
+<div id="preloader">
+    <div class="preloader-content">
+        <div class="preloader-logo">
+            <span class="logo-text">LUMÉ</span>
+            <span class="logo-sub">Studio</span>
+        </div>
+        <div class="preloader-spinner">
+            <div class="spinner-circle"></div>
+        </div>
+        <p class="preloader-text">جاري التحميل...</p>
+    </div>
+</div>
+    <!-- الهيكل سيكتمل في الخطوات القادمة -->
+     <!-- شريط التنقل -->
+<header class="navbar">
+    <div class="container">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">LUMÉ</span>
+                    <span class="logo-sub">Studio</span>
+                </a>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="about.html" class="nav-link">من نحن</a>
+                <a href="services.html" class="nav-link">الخدمات</a>
+                <a href="projects.html" class="nav-link">المشاريع</a>
+                <a href="contact.html" class="nav-link">تواصل معنا</a>
+                <a href="quote.html" class="nav-btn">طلب عرض سعر</a>
+            </div>
+            
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+    
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title" id="typing-text"></h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="500">
+                نحن نحول المساحات إلى قصص فاخرة تعكس شخصيتك وأسلوب حياتك
+            </p>
+            
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="800">
+                <a href="projects.html" class="btn-primary">عرض المشاريع</a>
+                <a href="quote.html" class="btn-secondary">طلب عرض سعر</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="scroll-indicator">
+        <div class="mouse">
+            <div class="wheel"></div>
+        </div>
+        <span>مرر للأسفل</span>
+    </div>
+</section>
+
+<!-- Intro Section -->
+<section class="intro-section" id="intro">
+    <div class="container">
+        <div class="intro-grid">
+            <div class="intro-text" data-aos="fade-right">
+                <h2 class="section-title">لماذا تختار <span class="highlight">LUMÉ</span>؟</h2>
+                <p class="section-description">
+                    نؤمن أن التصميم الداخلي ليس مجرد تنسيق للأثاث، بل هو فن خلق تجارب عيش استثنائية. 
+                    ندمج بين الجماليات الوظيفية والعناصر الفنية لنصنع مساحات تنبض بالحياة.
+                </p>
+                
+                <div class="stats-container">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                        <span class="stat-number" data-count="150">0</span>
+                        <span class="stat-label">مشروع مكتمل</span>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                        <span class="stat-number" data-count="8">0</span>
+                        <span class="stat-label">سنوات خبرة</span>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="600">
+                        <span class="stat-number" data-count="50">0</span>
+                        <span class="stat-label">عميل سعيد</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="intro-image" data-aos="fade-left" data-aos-delay="300">
+                <div class="image-frame">
+                    <img src="https://images.unsplash.com/photo-1615529328331-f8917597711f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="تصميم داخلي فاخر" class="frame-image">
+                    <div class="frame-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">مميزاتنا <span class="highlight">الفريدة</span></h2>
+            <p class="section-description">نقدم حلولاً مبتكرة تجمع بين الجمال والوظيفية</p>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <h3 class="feature-title">تصميم مخصص</h3>
+                <p class="feature-description">
+                    كل تصميم نصنعه ينبع من شخصية العميل وأسلوب حياته
+                </p>
+            </div>
+            
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="feature-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h3 class="feature-title">تصوير ثلاثي الأبعاد</h3>
+                <p class="feature-description">
+                    نعرض لك التصميم النهائي قبل التنفيذ بتقنية 3D عالية الجودة
+                </p>
+            </div>
+            
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+                <div class="feature-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3 class="feature-title">تسليم في الوقت المحدد</h3>
+                <p class="feature-description">
+                    نلتزم بالمواعيد النهائية ونحافظ على الجودة العالية
+                </p>
+            </div>
+            
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="800">
+                <div class="feature-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3 class="feature-title">دعم متكامل</h3>
+                <p class="feature-description">
+                    نبقى معك من البداية حتى النهاية وما بعد التسليم
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-text">LUMÉ</span>
+                <span class="logo-sub">Studio</span>
+                <p class="footer-description">
+                    نحن نصنع الفرق في كل مساحة نلمسها
+                </p>
+            </div>
+            
+            <div class="footer-links">
+                <h4 class="footer-title">روابط سريعة</h4>
+                <a href="index.html" class="footer-link">الرئيسية</a>
+                <a href="about.html" class="footer-link">من نحن</a>
+                <a href="services.html" class="footer-link">الخدمات</a>
+                <a href="projects.html" class="footer-link">المشاريع</a>
+                <a href="contact.html" class="footer-link">تواصل معنا</a>
+            </div>
+            
+            <div class="footer-contact">
+                <h4 class="footer-title">تواصل معنا</h4>
+                <p class="contact-info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    الرياض، المملكة العربية السعودية
+                </p>
+                <p class="contact-info">
+                    <i class="fas fa-phone"></i>
+                    +966 50 123 4567
+                </p>
+                <p class="contact-info">
+                    <i class="fas fa-envelope"></i>
+                    info@lumestudio.com
+                </p>
+            </div>
+            
+            <div class="footer-social">
+                <h4 class="footer-title">تابعنا</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-pinterest"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-behance"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 LUMÉ Studio. جميع الحقوق محفوظة.</p>
+            
+        </div>
+    </div>
+</footer>
+<script src="js/main.js"></script>
+<script>
+    AOS.init();
+</script>
+</body>
+</html>

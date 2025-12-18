@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طلب عرض سعر - LUMÉ Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quote.css">
+    <!-- PWA Meta Tags -->
+<meta name="theme-color" content="#8B7355">
+<link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<!-- Service Worker Registration -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/service-worker.js')
+        .then(registration => {
+          console.log('ServiceWorker registration successful');
+        })
+        .catch(err => {
+          console.log('ServiceWorker registration failed: ', err);
+        });
+    });
+  }
+</script>
+</head>
+<body>
+    <!-- نفس Navbar -->
+    <header class="navbar">
+        <!-- ... -->
+    </header>
+
+    <!-- Quote Hero -->
+    <section class="page-hero quote-hero">
+        <div class="container">
+            <div class="page-hero-content" data-aos="fade-up">
+                <h1 class="page-hero-title">طلب <span class="highlight">عرض سعر</span></h1>
+                <p class="page-hero-subtitle">
+                    املأ النموذج وسنتواصل معك خلال 24 ساعة لعرض مخصص لمشروعك
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Form -->
+    <section class="quote-form-section">
+        <div class="container">
+            <div class="form-container" data-aos="fade-up">
+                <div class="form-header">
+                    <h2 class="form-title">نموذج طلب عرض سعر</h2>
+                    <p class="form-subtitle">* جميع الحقول مطلوبة</p>
+                </div>
+                
+                <form id="quoteForm" class="quote-form">
+                    <div class="form-row">
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="100">
+                            <label for="name">
+                                <i class="fas fa-user"></i>
+                                الاسم الكامل
+                            </label>
+                            <input type="text" id="name" name="name" required 
+                                   placeholder="أدخل اسمك الكامل">
+                            <div class="focus-line"></div>
+                        </div>
+                        
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="150">
+                            <label for="phone">
+                                <i class="fas fa-phone"></i>
+                                رقم الهاتف
+                            </label>
+                            <input type="tel" id="phone" name="phone" required 
+                                   placeholder="مثال: 05XXXXXXXX">
+                            <div class="focus-line"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="200">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                البريد الإلكتروني
+                            </label>
+                            <input type="email" id="email" name="email" required 
+                                   placeholder="example@domain.com">
+                            <div class="focus-line"></div>
+                        </div>
+                        
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="250">
+                            <label for="projectType">
+                                <i class="fas fa-building"></i>
+                                نوع المشروع
+                            </label>
+                            <select id="projectType" name="projectType" required>
+                                <option value="" disabled selected>اختر نوع المشروع</option>
+                                <option value="residential">سكني (شقة/فيلا)</option>
+                                <option value="commercial">تجاري (مكتب/معرض)</option>
+                                <option value="cafe">كافيه/مطعم</option>
+                                <option value="other">آخر</option>
+                            </select>
+                            <div class="focus-line"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="300">
+                            <label for="budget">
+                                <i class="fas fa-money-bill-wave"></i>
+                                الميزانية المتوقعة
+                            </label>
+                            <select id="budget" name="budget" required>
+                                <option value="" disabled selected>اختر الفئة المالية</option>
+                                <option value="50k-100k">50,000 - 100,000 ريال</option>
+                                <option value="100k-200k">100,000 - 200,000 ريال</option>
+                                <option value="200k-500k">200,000 - 500,000 ريال</option>
+                                <option value="500k+">أكثر من 500,000 ريال</option>
+                                <option value="notsure">غير محدد</option>
+                            </select>
+                            <div class="focus-line"></div>
+                        </div>
+                        
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="350">
+                            <label for="timeline">
+                                <i class="fas fa-calendar-alt"></i>
+                                الجدول الزمني
+                            </label>
+                            <select id="timeline" name="timeline" required>
+                                <option value="" disabled selected>اختر المدة المتوقعة</option>
+                                <option value="urgent">عاجل (أقل من شهر)</option>
+                                <option value="1-3months">1 - 3 أشهر</option>
+                                <option value="3-6months">3 - 6 أشهر</option>
+                                <option value="flexible">مرن</option>
+                            </select>
+                            <div class="focus-line"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width" data-aos="fade-up" data-aos-delay="400">
+                        <label for="message">
+                            <i class="fas fa-comment-alt"></i>
+                            وصف المشروع
+                        </label>
+                        <textarea id="message" name="message" rows="5" required 
+                                  placeholder="صف مشروعك بالتفصيل، المساحة، الموقع، وأي أفكار لديك..."></textarea>
+                        <div class="focus-line"></div>
+                        <div class="char-counter">
+                            <span id="charCount">0</span> / 1000 حرف
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width" data-aos="fade-up" data-aos-delay="450">
+                        <label for="attachment">
+                            <i class="fas fa-paperclip"></i>
+                            إرفاق ملفات (اختياري)
+                        </label>
+                        <div class="file-upload">
+                            <input type="file" id="attachment" name="attachment" 
+                                   accept="image/*,.pdf,.doc,.docx" multiple>
+                            <label for="attachment" class="upload-label">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span>اسحب وأفلت الملفات أو انقر للاختيار</span>
+                                <span class="file-types">(PDF, Word, Images)</span>
+                            </label>
+                            <div class="file-list" id="fileList"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-submit" data-aos="fade-up" data-aos-delay="500">
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <span class="btn-text">إرسال الطلب</span>
+                            <div class="loader" id="loader">
+                                <div class="spinner"></div>
+                            </div>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Message Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 class="modal-title">تم إرسال طلبك بنجاح!</h3>
+            <p class="modal-message">
+                شكراً لك على تواصلك معنا. سنقوم بالرد عليك خلال 24 ساعة عمل.
+            </p>
+            <div class="modal-actions">
+                <button class="modal-btn" id="closeModal">حسناً</button>
+                <a href="whatsapp://send?phone=+966501234567" class="modal-btn whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Process Steps -->
+    <section class="quote-process-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">كيف <span class="highlight">نعمل</span></h2>
+            
+            <div class="process-timeline">
+                <div class="process-step" data-aos="fade-right">
+                    <div class="step-circle">1</div>
+                    <div class="step-content">
+                        <h3>تقديم الطلب</h3>
+                        <p>املأ النموذج أعلاه بجميع التفاصيل المطلوبة</p>
+                    </div>
+                </div>
+                
+                <div class="process-step" data-aos="fade-right" data-aos-delay="100">
+                    <div class="step-circle">2</div>
+                    <div class="step-content">
+                        <h3>التواصل الأولي</h3>
+                        <p>سنتصل بك خلال 24 ساعة للاستفسار عن التفاصيل</p>
+                    </div>
+                </div>
+                
+                <div class="process-step" data-aos="fade-right" data-aos-delay="200">
+                    <div class="step-circle">3</div>
+                    <div class="step-content">
+                        <h3>الدراسة والتحليل</h3>
+                        <p>نقوم بدراسة متطلباتك وتحليلها بعناية</p>
+                    </div>
+                </div>
+                
+                <div class="process-step" data-aos="fade-right" data-aos-delay="300">
+                    <div class="step-circle">4</div>
+                    <div class="step-content">
+                        <h3>تقديم العرض</h3>
+                        <p>نقدم لك عرضاً مفصلاً مع التصاميم الأولية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="quote-faq-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">أسئلة <span class="highlight">شائعة</span></h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>كم تستغرق عملية الرد؟</h3>
+                    <p>نرد على جميع الاستفسارات خلال 24 ساعة عمل.</p>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-icon">
+                        <i class="fas fa-money-bill"></i>
+                    </div>
+                    <h3>هل العرض مجاني؟</h3>
+                    <p>نعم، جميع العروض والتشاورات الأولية مجانية تماماً.</p>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>هل معلوماتي آمنة؟</h3>
+                    <p>نحن نلتزم بخصوصية بياناتك ولا نشاركها مع أي طرف ثالث.</p>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <h3>هل يمكنني تعديل الطلب؟</h3>
+                    <p>يمكنك التواصل معنا لتعديل أي معلومات بعد الإرسال.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="quote-cta-section" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-content">
+                <h2>هل لديك استفسار عاجل؟</h2>
+                <p>يمكنك التواصل معنا مباشرة عبر واتساب</p>
+                <a href="whatsapp://send?phone=+966501234567" class="whatsapp-cta">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>تواصل عبر واتساب</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- ... -->
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/quote.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
